@@ -8,6 +8,16 @@ Before moving into software development, I built 10+ years of professional exper
 
 ## Featured Projects
 
+### Auto Parts Cataloger — AI-Assisted Data Enrichment Prototype
+
+Ruby on Rails · Excel workflows · Data validation · Claude Code
+
+- Defined an Excel-to-Excel workflow to enrich automotive parts data using manufacturer and official sources.
+- Set rules for source traceability, discrepancy review, and leaving unverified fields blank.
+- Used Claude Code to implement a working prototype in two days. My contribution focused on problem framing, source criteria, validation rules, and product decisions; Claude Code generated the application code and tests.
+
+[View repository and demonstration](https://github.com/urb-aespinosa/catalogador-autopartes)
+
 ### Bloomdory — AI-Powered Scheduling Application
 Ruby on Rails · PostgreSQL · RubyLLM · LLM Agents · Tool Calling · Heroku
 
