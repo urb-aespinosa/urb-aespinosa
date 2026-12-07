@@ -1,48 +1,93 @@
-# Hi, I'm Antonio Espinosa
+# Hi, I'm Antonio 👋
 
-Software Developer focused on backend development and applied AI.
+I'm a software developer building applications with **Ruby on Rails, Python, and applied AI**. My projects involve API integrations, LLM agents, asynchronous workflows, audio processing, and automated testing.
 
-I build Ruby on Rails applications involving LLM agents, APIs, relational databases, background jobs, and asynchronous workflows. I recently completed Le Wagon's 400-hour AI Software Development Bootcamp, where I developed and deployed software projects from problem definition through working MVPs.
+I completed Le Wagon’s **400-hour AI Software Development Bootcamp** and **CS50’s Introduction to Programming with Python**.
 
-Before moving into software development, I built 10+ years of professional experience solving complex problems and coordinating multidisciplinary projects.
+Before moving into software development, I built **10+ years of professional experience in urban development and project execution**, coordinating government, private-sector, and nonprofit stakeholders. That experience informs how I approach requirements, problem-solving, prioritization, and implementation.
+
+I’m interested in software engineering opportunities involving backend development, applied AI, APIs, integrations, automation, and data-driven products.
+
+## Tech Stack
+
+**Backend & Web Development**
+- Ruby, Ruby on Rails, Python
+- SQL, PostgreSQL, Active Record
+- JavaScript, Stimulus, HTML, CSS
+- Active Job, Turbo Streams
+
+**APIs & Testing**
+- REST API integration, JSON, Requests
+- pytest, input validation, exception handling
+- Simulated API responses and user input
+
+**Applied AI & Workflows**
+- LLM integration, RubyLLM, AI agents, tool calling
+- Prompt design and iteration
+- Audio conversion and transcription
+- Cloudinary, Active Storage
+
+**Development & Spatial Tools**
+- Git, GitHub, Heroku
+- GeoPy, QGIS, ArcGIS
 
 ## Featured Projects
 
-### Auto Parts Cataloger — AI-Assisted Data Enrichment Prototype
+### 🚲 Bike Radar
 
-Ruby on Rails · Excel workflows · Data validation · Claude Code
+Python command-line application that helps Mexico City’s ECOBICI users find nearby stations with available bicycles or docking spaces.
 
-- Defined an Excel-to-Excel workflow to enrich automotive parts data using manufacturer and official sources.
-- Set rules for source traceability, discrepancy review, and leaving unverified fields blank.
-- Used Claude Code to implement a working prototype in two days. My contribution focused on problem framing, source criteria, validation rules, and product decisions; Claude Code generated the application code and tests.
+- Integrates station information and availability from public GBFS APIs.
+- Filters stations by geographic distance, operational status, and availability.
+- Sorts results by proximity and displays each station’s latest report time.
+- Includes input validation, HTTP error handling, and request timeouts.
+- Includes **15 automated tests with pytest**, using simulated API responses and user input.
 
-[View repository and demonstration](https://github.com/urb-aespinosa/catalogador-autopartes)
+**Tech:** Python, Requests, GeoPy, pytest
 
-### Bloomdory — AI-Powered Scheduling Application
-Ruby on Rails · PostgreSQL · RubyLLM · LLM Agents · Tool Calling · Heroku
+[Repository](https://github.com/urb-aespinosa/bike-radar) · [Video demo](https://youtu.be/bJKAxEwDj9E)
 
-- Co-developed an AI agent backend that translates natural-language requests into calendar actions.
-- Integrated LLM tool calling for creating, updating, and deleting activities through predefined operations.
-- Implemented the workflow from user request → LLM interpretation → tool selection → application logic → database persistence.
-- Tested and iteratively refined prompts and tool instructions based on agent behavior.
+### 📅 Bloomdory
 
-### MatrIA — AI-Assisted Testimony Processing Application
-Ruby on Rails · PostgreSQL · Cloudinary · Active Storage · Active Job · Turbo Streams · Heroku
+Ruby on Rails scheduling application developed by a four-person team. An LLM-powered agent translates natural-language requests into calendar actions.
 
-- Implemented the audio processing and transcription workflow.
-- Integrated Cloudinary storage and WAV conversion for uploaded audio.
-- Connected background jobs with Turbo Streams and a Rails partial to update the UI during asynchronous processing and display results when completed.
+**My contributions:** co-developed the AI agent backend, integrated RubyLLM, and helped implement tools for creating, updating, and deleting activities. Tested requests and refined prompts and tool instructions to improve agent behavior.
 
-## Technical Skills
+The team built and deployed a working MVP in one week.
 
-**Languages & Frameworks:** Ruby, Ruby on Rails, JavaScript, SQL, HTML/CSS, Stimulus, Turbo Streams
+**Tech:** Ruby on Rails, PostgreSQL, RubyLLM, LLM agents, tool calling, Heroku
 
-**Backend & Data:** REST APIs, Active Record, PostgreSQL, MVC, Active Job / Background Jobs
+[Repository](https://github.com/menichettijillian/bloomdory)
 
-**AI:** LLM Integration, AI Agents, Tool Calling, Prompt Design & Iteration
+### 🎙️ MatrIA
 
-**Development:** Git, GitHub, Heroku, Cloudinary, Active Storage
+AI-assisted Ruby on Rails application developed by a four-person team to support testimony recording, transcription, review, and sharing with authorized representatives.
 
-## Currently
+**My contributions:** implemented the audio processing and transcription workflow, including Cloudinary storage and conversion to WAV. Integrated background jobs and Turbo Streams for asynchronous interface updates, and contributed to product scoping and MVP prioritization.
 
-Building deeper software engineering experience while continuing to develop my skills in backend development, APIs, applied AI, and data.
+**Tech:** Ruby on Rails, PostgreSQL, Cloudinary, Active Storage, Active Job, Turbo Streams
+
+[Repository](https://github.com/YaelSJ/matria)
+
+### 🔧 Auto Parts Cataloger
+
+AI-assisted Rails prototype for enriching an automotive parts catalog through an Excel-to-Excel workflow.
+
+**My contributions:** defined requirements, source priorities, validation rules, and traceability criteria. Used Claude Code to implement the prototype, prioritizing manufacturer evidence and leaving unverified information blank.
+
+The prototype was developed in two days and produced an eight-sheet workbook with source and validation records.
+
+**Tech:** Ruby on Rails, Excel workflows, data validation, Claude Code
+
+[Repository](https://github.com/urb-aespinosa/catalogador-autopartes)
+
+## Education & Training
+
+- **CS50’s Introduction to Programming with Python** — completed December 2026. [Certificate](https://cs50.harvard.edu/certificates/0d807573-69ba-4fa7-8b67-343a86f52073)
+- **Le Wagon AI Software Development Bootcamp** — 400 hours, completed September 2026.
+
+## Connect
+
+Based in Mexico City. Open to software development opportunities where I can contribute my technical skills and experience solving complex implementation problems.
+
+[LinkedIn](https://www.linkedin.com/in/antoespinosa/) · [GitHub](https://github.com/urb-aespinosa)
