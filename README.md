@@ -57,7 +57,7 @@ The team built and deployed a working MVP in one week.
 
 **Tech:** Ruby on Rails, PostgreSQL, RubyLLM, LLM agents, tool calling, Heroku
 
-[Repository](https://github.com/menichettijillian/bloomdory)
+[Repository](https://github.com/urb-aespinosa/bloomdory)
 
 ### 🎙️ MatrIA
 
@@ -67,7 +67,7 @@ AI-assisted Ruby on Rails application developed by a four-person team to support
 
 **Tech:** Ruby on Rails, PostgreSQL, Cloudinary, Active Storage, Active Job, Turbo Streams
 
-[Repository](https://github.com/YaelSJ/matria)
+[Repository](https://github.com/urb-aespinosa/matria)
 
 ### 🔧 Auto Parts Cataloger
 
